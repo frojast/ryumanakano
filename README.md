@@ -29,13 +29,13 @@ Sistema completo de registro de estudiantes para un seminario de IA, desarrollad
 ## Stack Tecnológico
 
 ### Backend
-- **FastAPI**: Framework web moderno y rápido
-- **SQLAlchemy**: ORM para manejo de base de datos
+- **FastAPI**: Framework web moderno y rápido  https://fastapi.tiangolo.com
+- **SQLAlchemy**: ORM para manejo de base de datos https://www.sqlalchemy.org/
 - **PyMySQL**: Conector para MySQL
 - **Pydantic**: Validación de datos y serialización
 
 ### Frontend
-- **React**: Biblioteca para interfaces de usuario
+- **React**: Biblioteca para interfaces de usuario https://react.dev/
 - **Material-UI**: Componentes de interfaz siguiendo Material Design
 - **Axios**: Cliente HTTP para comunicación con la API
 
